@@ -1,0 +1,11 @@
+
+streamlit
+yfinance
+ta
+xgboost
+joblib
+scikit-learn
+torch
+pandas
+numpy
+matplotlib
