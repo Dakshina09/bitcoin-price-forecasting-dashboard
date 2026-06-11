@@ -81,6 +81,8 @@ Walk-forward validation was used to evaluate model performance across multiple t
 
 The dashboard fetches latest Bitcoin data from Yahoo Finance, calculates indicators, loads the trained model, and outputs the predicted next-day closing price.
 
+https://bitcoin-price-forecasting-dashboard.streamlit.app/
+
 ## Limitations
 
 Bitcoin is highly volatile and difficult to forecast.  
